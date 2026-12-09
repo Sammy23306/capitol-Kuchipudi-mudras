@@ -1649,6 +1649,14 @@
     "imageSrc": "/gallery/screenshots/recGMWzedvoALJ3Wb.webp"
   },
   {
+    "recordId": "jakelee2029-aerodose",
+    "projectName": "Aerodose",
+    "demoUrl": "https://aerodose.vercel.app",
+    "codeUrl": "https://github.com/jakelee2029/aerodose",
+    "githubUsername": "jakelee2029",
+    "imageSrc": "/gallery/screenshots/jakelee2029-aerodose.jpg"
+  },
+  {
     "recordId": "voltstimesamps-prebuiltpcplatform",
     "projectName": "Prebuilt PC Platform",
     "demoUrl": "https://findapc.org",
