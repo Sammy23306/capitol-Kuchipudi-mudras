@@ -1649,6 +1649,14 @@
     "imageSrc": "/gallery/screenshots/recGMWzedvoALJ3Wb.webp"
   },
   {
+    "recordId": "reyaanshgdGreenPath",
+    "projectName": "GreenPath",
+    "demoUrl": "https://github.com/reyaanshgd/CAC_Github/blob/main/GreenPath%20video%20submission.mp4",
+    "codeUrl": "https://github.com/reyaanshgd/CAC_Github/tree/main",
+    "githubUsername": "reyaanshgd",
+    "imageSrc": "/gallery/screenshots/GreenPath.webp"
+  },
+  {
     "recordId": "rryann0-hygieia",
     "projectName": "Hygieia",
     "demoUrl": "https://hygieia-demo.onrender.com",
