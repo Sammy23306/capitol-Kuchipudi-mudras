@@ -1657,6 +1657,14 @@
     "imageSrc": "/gallery/screenshots/rryann0-hygieia.webp"
   },
   {
+    "recordId": "guptaronav-sideline",
+    "projectName": "Sideline",
+    "demoUrl": "https://github.com/guptaronav/Sideline/releases/tag/v0.1.0",
+    "codeUrl": "https://github.com/guptaronav/Sideline",
+    "githubUsername": "guptaronav",
+    "imageSrc": "/gallery/screenshots/guptaronav-sideline.webp"/
+  },
+  {
     "recordId": "Ethan-Explorer-Inkwell-AI",
     "projectName": "Inkwell AI",
     "demoUrl": "https://snap.berkeley.edu/snap/snap.html#present:Username=blockyethan&ProjectName=Ethan%20Cheng%20-%20CAC%20Inkwell%20App%20-%20Final",
