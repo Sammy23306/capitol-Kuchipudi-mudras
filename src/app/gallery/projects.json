@@ -1649,6 +1649,14 @@
     "imageSrc": "/gallery/screenshots/recGMWzedvoALJ3Wb.webp"
   },
   {
+    "recordId": "voltstimesamps-prebuiltpcplatform",
+    "projectName": "Prebuilt PC Platform",
+    "demoUrl": "https://findapc.org",
+    "codeUrl": "https://github.com/voltstimesamps/prebuilt-pc-platform/",
+    "githubUsername": "voltstimesamps",
+    "imageSrc": "/gallery/screenshots/prebuilt-pc-platform-cover.webp"
+  },
+  {
     "recordId": "reyaanshgdGreenPath",
     "projectName": "GreenPath",
     "demoUrl": "https://github.com/reyaanshgd/CAC_Github/blob/main/GreenPath%20video%20submission.mp4",
