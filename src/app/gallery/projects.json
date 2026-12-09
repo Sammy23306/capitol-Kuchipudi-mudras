@@ -1641,6 +1641,14 @@
     "imageSrc": "/gallery/screenshots/recGMWzedvoALJ3Wb.webp"
   },
   {
+    "recordId": "ilaws-insquire",
+    "projectName": "InsQuire",
+    "demoUrl": "https://ed.insquire.org",
+    "codeUrl": "https://github.com/ilaws/insquire",
+    "githubUsername": "ilaws",
+    "imageSrc": "/gallery/screenshots/ilaws-insquire.webp"
+  },
+  {
     "recordId": "aleemahmad101-clearvalue",
     "projectName": "ClearValue",
     "demoUrl": "https://aleemahmad101.github.io/congressional-app-challenge/",
