@@ -1657,6 +1657,14 @@
     "imageSrc": "/gallery/screenshots/recGMWzedvoALJ3Wb.webp"
   },
   {
+    "recordId": "madnguyen070109-alt-madng",
+    "projectName": "SyncStep",
+    "demoUrl": "https://syncstep-247ce.web.app/",
+    "codeUrl": "https://github.com/madnguyen070109-alt/madng",
+    "githubUsername": "madnguyen070109-alt",
+    "imageSrc": "/gallery/screenshots/Screenshot 2026-08-01 224946.webp"
+  },
+  {
     "recordId":"inweather1ng-do-the-salmon-like-my-creek",
     "projectName":"Do the Salmon Like My Creek?",
     "demoUrl":"https://dothesalmonlikemycreek.streamlit.app",
