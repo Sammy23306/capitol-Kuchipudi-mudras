@@ -9,6 +9,14 @@
   },
 
   {
+   "recordId": "<Philipe-Pajishvili>-<Lumen-Website>",
+    "projectName": "Lumen",
+    "demoUrl": "philipe-pajishvili.github.io/Lumen-Website/",
+    "codeUrl": "https://github.com/Philipe-Pajishvili/Lumen-Website",
+    "githubUsername": "Philipe-Pajishvili",
+    "imageSrc": "/gallery/screenshots/Lumenfavicon.webp"
+  },
+  {
     "recordId": "recZPTctXUSGFWmLF",
     "projectName": "Sobersteps",
     "demoUrl": "https://soberstepsofficial.vercel.app/",
@@ -1655,7 +1663,16 @@
     "codeUrl": "https://github.com/madnguyen070109-alt/madng",
     "githubUsername": "madnguyen070109-alt",
     "imageSrc": "/gallery/screenshots/Screenshot 2026-08-01 224946.webp"
-}
+  },
+  {
+    "recordId":"inweather1ng-do-the-salmon-like-my-creek",
+    "projectName":"Do the Salmon Like My Creek?",
+    "demoUrl":"https://dothesalmonlikemycreek.streamlit.app",
+    "codeUrl":"https://github.com/inweather1ng/Do_the_Salmon_Like_My_Creek",
+    "githubUsername":"inweather1ng",
+    "imageSrc":"/gallery/screenshots/inweather1ng-do-the-salmon-like-my-creek.webp"
+  },
+  {
     "recordId": "honorspreplab-farmer-daily",
     "projectName": "Farmer Daily",
     "demoUrl": "https://calm-desert-02e51f41e.1.azurestaticapps.net",
@@ -2174,6 +2191,20 @@
     "imageSrc": "/gallery/screenshots/hipernit-wildfireready.webp"
   },
   {
+  "recordId": "lyonmathprep-repquest",
+  "projectName": "RepQuest",
+  "demoUrl": "https://lyonmathprep.github.io/repquest/",
+  "codeUrl": "https://github.com/LyonMathPrep/repquest",
+  "githubUsername": "LyonMathPrep",
+  "imageSrc": "/gallery/placeholder.svg"
+  },
+  {
+    "recordId": "abhigyankumarpathak-focus",
+    "projectName": "Focus",
+    "demoUrl": "https://focus-web-1zap.onrender.com/",
+    "codeUrl": "https://github.com/abhigyankumarpathak/your-app",
+    "githubUsername": "abhigyankumarpathak",
+    "imageSrc": "/gallery/screenshots/abhigyankumarpathak-focus.webp"
     "recordId": "lyonmathprep-repquest",
     "projectName": "RepQuest",
     "demoUrl": "https://lyonmathprep.github.io/repquest/",
