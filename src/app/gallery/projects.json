@@ -2175,6 +2175,20 @@
     "imageSrc": "/gallery/screenshots/hipernit-wildfireready.webp"
   },
   {
+  "recordId": "lyonmathprep-repquest",
+  "projectName": "RepQuest",
+  "demoUrl": "https://lyonmathprep.github.io/repquest/",
+  "codeUrl": "https://github.com/LyonMathPrep/repquest",
+  "githubUsername": "LyonMathPrep",
+  "imageSrc": "/gallery/placeholder.svg"
+  },
+  {
+    "recordId": "abhigyankumarpathak-focus",
+    "projectName": "Focus",
+    "demoUrl": "https://focus-web-1zap.onrender.com/",
+    "codeUrl": "https://github.com/abhigyankumarpathak/your-app",
+    "githubUsername": "abhigyankumarpathak",
+    "imageSrc": "/gallery/screenshots/abhigyankumarpathak-focus.webp"
     "recordId": "lyonmathprep-repquest",
     "projectName": "RepQuest",
     "demoUrl": "https://lyonmathprep.github.io/repquest/",
