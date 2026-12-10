@@ -1657,6 +1657,14 @@
     "imageSrc": "/gallery/screenshots/recGMWzedvoALJ3Wb.webp"
   },
   {
+    "recordId": "SnowyLemon-orion-target-scanner",
+    "projectName": "Orion Target Scanner",
+    "demoUrl": "https://orion-target-scanner.onrender.com",
+    "codeUrl": "https://github.com/SnowyLemon/orion-target-scanner",
+    "githubUsername": "SnowyLemon",
+    "imageSrc": "/gallery/screenshots/SnowyLemon-orion-target-scanner.webp"
+  },
+  {
     "recordId": "htvarkali-iris",
     "projectName": "Iris",
     "demoUrl": "https://iris-murex-one.vercel.app/",
